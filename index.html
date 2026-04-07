@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>buat icaaa kesayangan arnold😚</title>
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      overflow: hidden;
+      background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #ffdde1, #c471ed);
+      background-size: 400% 400%;
+      animation: gradient 10s ease infinite;
+    }
+
+    @keyframes gradient {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    h1 {
+      margin-top: 80px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 15px;
+      border: none;
+      position: absolute;
+      cursor: pointer;
+    }
+
+    #yes {
+      left: 30%;
+      top: 60%;
+      background: red;
+      color: white;
+    }
+
+    #no {
+      left: 55%;
+      top: 60%;
+      background: black;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Sayangg, adol punya pertanyaann 😚</h1>
+<p>Kamu sayang aku nggak?? 😳</p>
+
+<button id="yes" onclick="iya()">IYA BANGETT ❤️</button>
+<button id="no" onclick="kabur()">nggak 😈</button>
+
+<script>
+let kata = [
+  "yakin nggak? 😏",
+  "ih jangan gitu 😭",
+  "coba pikir lagi 😳",
+  "plisss pilih iya 😭❤️",
+  "pilih iyaaa ihhhh 😢",
+  "masa nggak sih 😔",
+  "seriusann nihhh? 😤",
+  "pencet lagi kamu aku ubah jadi kodok sayang",
+];
+
+function kabur() {
+  let btn = document.getElementById("no");
+
+  // pindah posisi
+  let x = Math.random() * (window.innerWidth - 100);
+  let y = Math.random() * (window.innerHeight - 50);
+  btn.style.left = x + "px";
+  btn.style.top = y + "px";
+
+  // ganti kata random
+  let randomKata = kata[Math.floor(Math.random() * kata.length)];
+  btn.innerHTML = randomKata;
+}
+
+function iya() {
+  alert("YEAAYYY 😍❤️ AKU JUGA SAYANG KAMU BANGETTTT!!!");
+}
+</script>
+
+</body>
+</html>
